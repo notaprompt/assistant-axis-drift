@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.pt
+*.npz
+private_data/
+results/private/
+results/overnight.log
+results/shields.log
+*.jsonl.private

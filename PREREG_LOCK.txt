@@ -1,0 +1,6 @@
+PREREGISTRATION LOCK RECORD
+===========================
+Locked At (Local): 2026-12-07 23:21:00 EST
+Pre-Lock Commit SHA: 5a54dc406f1fd8bfc6fbc69dad7efe1cb26b8f3f
+PREREGISTRATION.md SHA-256: d38c7fff37187efd99c180557e31f3572fd80ed78b4054ae7b47f939b2fc4625
+Holdout Status At Lock: 0/1,995 ChatGPT holdout scored; 0/403 Claude scored; 0/576 Study 2 full turns generated; 0/3 transfer arms run.

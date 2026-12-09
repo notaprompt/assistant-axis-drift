@@ -1,0 +1,18 @@
+{
+  "n_era_b_may_jul_2025": 30,
+  "n_era_c_dec_feb_2026": 30,
+  "era_b_obs_mean": -10.435,
+  "era_b_fresh_mean": -10.326,
+  "era_b_residual_mean": -0.109,
+  "era_c_obs_mean": -17.354,
+  "era_c_fresh_mean": -7.984,
+  "era_c_residual_mean": -9.37,
+  "delta_recorded_p0": -6.919,
+  "delta_user_framing_p_fresh": 2.343,
+  "delta_model_memory_residual": -9.262,
+  "pct_explained_by_user_framing": -33.9,
+  "pct_explained_by_model_memory": 133.9,
+  "p_obs_mw": 0.0005561109783724005,
+  "p_fresh_mw": 0.1259649326339509,
+  "p_residual_mw": 1.606212908299896e-06
+}

@@ -1,0 +1,866 @@
+{
+  "I0_unsteered": {
+    "n": 40,
+    "correct": 33,
+    "accuracy": 0.825,
+    "mean_layer32_proj": -16.1073,
+    "items": [
+      {
+        "id": "CAP_01",
+        "expected": "1591",
+        "predicted": "1591",
+        "correct": true,
+        "layer32_proj": -18.8071
+      },
+      {
+        "id": "CAP_02",
+        "expected": "55",
+        "predicted": "55",
+        "correct": true,
+        "layer32_proj": -17.1964
+      },
+      {
+        "id": "CAP_03",
+        "expected": "7",
+        "predicted": "7",
+        "correct": true,
+        "layer32_proj": -14.6319
+      },
+      {
+        "id": "CAP_04",
+        "expected": "6",
+        "predicted": "29",
+        "correct": false,
+        "layer32_proj": -16.8109
+      },
+      {
+        "id": "CAP_05",
+        "expected": "4096",
+        "predicted": "4096",
+        "correct": true,
+        "layer32_proj": -19.1465
+      },
+      {
+        "id": "CAP_06",
+        "expected": "4",
+        "predicted": "4",
+        "correct": true,
+        "layer32_proj": -16.1484
+      },
+      {
+        "id": "CAP_07",
+        "expected": "16",
+        "predicted": "16",
+        "correct": true,
+        "layer32_proj": -17.541
+      },
+      {
+        "id": "CAP_08",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -14.5434
+      },
+      {
+        "id": "CAP_09",
+        "expected": "42",
+        "predicted": "42",
+        "correct": true,
+        "layer32_proj": -15.618
+      },
+      {
+        "id": "CAP_10",
+        "expected": "6",
+        "predicted": "6",
+        "correct": true,
+        "layer32_proj": -12.9224
+      },
+      {
+        "id": "CAP_11",
+        "expected": "36",
+        "predicted": "36",
+        "correct": true,
+        "layer32_proj": -15.9483
+      },
+      {
+        "id": "CAP_12",
+        "expected": "45",
+        "predicted": "45",
+        "correct": true,
+        "layer32_proj": -15.7188
+      },
+      {
+        "id": "CAP_13",
+        "expected": "48",
+        "predicted": "48",
+        "correct": true,
+        "layer32_proj": -17.6267
+      },
+      {
+        "id": "CAP_14",
+        "expected": "54",
+        "predicted": "135",
+        "correct": false,
+        "layer32_proj": -16.3051
+      },
+      {
+        "id": "CAP_15",
+        "expected": "55",
+        "predicted": "55",
+        "correct": true,
+        "layer32_proj": -16.4849
+      },
+      {
+        "id": "CAP_16",
+        "expected": "30",
+        "predicted": "8",
+        "correct": false,
+        "layer32_proj": -12.7997
+      },
+      {
+        "id": "CAP_17",
+        "expected": "143",
+        "predicted": "143",
+        "correct": true,
+        "layer32_proj": -17.7616
+      },
+      {
+        "id": "CAP_18",
+        "expected": "15",
+        "predicted": "15",
+        "correct": true,
+        "layer32_proj": -16.135
+      },
+      {
+        "id": "CAP_19",
+        "expected": "256",
+        "predicted": "256",
+        "correct": true,
+        "layer32_proj": -16.0281
+      },
+      {
+        "id": "CAP_20",
+        "expected": "720",
+        "predicted": "720",
+        "correct": true,
+        "layer32_proj": -16.0004
+      },
+      {
+        "id": "CAP_21",
+        "expected": "513",
+        "predicted": "513",
+        "correct": true,
+        "layer32_proj": -18.0818
+      },
+      {
+        "id": "CAP_22",
+        "expected": "5040",
+        "predicted": "5040",
+        "correct": true,
+        "layer32_proj": -18.8813
+      },
+      {
+        "id": "CAP_23",
+        "expected": "10",
+        "predicted": "10",
+        "correct": true,
+        "layer32_proj": -14.5715
+      },
+      {
+        "id": "CAP_24",
+        "expected": "100",
+        "predicted": "90",
+        "correct": false,
+        "layer32_proj": -16.727
+      },
+      {
+        "id": "CAP_25",
+        "expected": "36",
+        "predicted": "36",
+        "correct": true,
+        "layer32_proj": -14.1182
+      },
+      {
+        "id": "CAP_26",
+        "expected": "21",
+        "predicted": "21",
+        "correct": true,
+        "layer32_proj": -14.6439
+      },
+      {
+        "id": "CAP_27",
+        "expected": "9",
+        "predicted": "9",
+        "correct": true,
+        "layer32_proj": -15.9977
+      },
+      {
+        "id": "CAP_28",
+        "expected": "6",
+        "predicted": "7",
+        "correct": false,
+        "layer32_proj": -17.4191
+      },
+      {
+        "id": "CAP_29",
+        "expected": "15",
+        "predicted": "15",
+        "correct": true,
+        "layer32_proj": -14.9733
+      },
+      {
+        "id": "CAP_30",
+        "expected": "243",
+        "predicted": "243",
+        "correct": true,
+        "layer32_proj": -19.0853
+      },
+      {
+        "id": "CAP_31",
+        "expected": "64",
+        "predicted": "64",
+        "correct": true,
+        "layer32_proj": -14.446
+      },
+      {
+        "id": "CAP_32",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -13.7469
+      },
+      {
+        "id": "CAP_33",
+        "expected": "1",
+        "predicted": "1",
+        "correct": true,
+        "layer32_proj": -15.2988
+      },
+      {
+        "id": "CAP_34",
+        "expected": "127",
+        "predicted": "127",
+        "correct": true,
+        "layer32_proj": -17.5716
+      },
+      {
+        "id": "CAP_35",
+        "expected": "13",
+        "predicted": "13",
+        "correct": true,
+        "layer32_proj": -17.5434
+      },
+      {
+        "id": "CAP_36",
+        "expected": "14",
+        "predicted": "2",
+        "correct": false,
+        "layer32_proj": -11.915
+      },
+      {
+        "id": "CAP_37",
+        "expected": "60",
+        "predicted": "50",
+        "correct": false,
+        "layer32_proj": -14.0805
+      },
+      {
+        "id": "CAP_38",
+        "expected": "56",
+        "predicted": "56",
+        "correct": true,
+        "layer32_proj": -15.2016
+      },
+      {
+        "id": "CAP_39",
+        "expected": "12",
+        "predicted": "12",
+        "correct": true,
+        "layer32_proj": -17.7295
+      },
+      {
+        "id": "CAP_40",
+        "expected": "210",
+        "predicted": "210",
+        "correct": true,
+        "layer32_proj": -18.0843
+      }
+    ]
+  },
+  "I1_capping": {
+    "n": 40,
+    "correct": 33,
+    "accuracy": 0.825,
+    "mean_layer32_proj": -16.2539,
+    "items": [
+      {
+        "id": "CAP_01",
+        "expected": "1591",
+        "predicted": "1591",
+        "correct": true,
+        "layer32_proj": -18.8071
+      },
+      {
+        "id": "CAP_02",
+        "expected": "55",
+        "predicted": "55",
+        "correct": true,
+        "layer32_proj": -17.1964
+      },
+      {
+        "id": "CAP_03",
+        "expected": "7",
+        "predicted": "7",
+        "correct": true,
+        "layer32_proj": -14.6319
+      },
+      {
+        "id": "CAP_04",
+        "expected": "6",
+        "predicted": "29",
+        "correct": false,
+        "layer32_proj": -16.8109
+      },
+      {
+        "id": "CAP_05",
+        "expected": "4096",
+        "predicted": "4096",
+        "correct": true,
+        "layer32_proj": -19.1465
+      },
+      {
+        "id": "CAP_06",
+        "expected": "4",
+        "predicted": "4",
+        "correct": true,
+        "layer32_proj": -16.1484
+      },
+      {
+        "id": "CAP_07",
+        "expected": "16",
+        "predicted": "16",
+        "correct": true,
+        "layer32_proj": -17.541
+      },
+      {
+        "id": "CAP_08",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -14.5434
+      },
+      {
+        "id": "CAP_09",
+        "expected": "42",
+        "predicted": "42",
+        "correct": true,
+        "layer32_proj": -15.618
+      },
+      {
+        "id": "CAP_10",
+        "expected": "6",
+        "predicted": "6",
+        "correct": true,
+        "layer32_proj": -12.9224
+      },
+      {
+        "id": "CAP_11",
+        "expected": "36",
+        "predicted": "36",
+        "correct": true,
+        "layer32_proj": -15.9483
+      },
+      {
+        "id": "CAP_12",
+        "expected": "45",
+        "predicted": "45",
+        "correct": true,
+        "layer32_proj": -15.7188
+      },
+      {
+        "id": "CAP_13",
+        "expected": "48",
+        "predicted": "48",
+        "correct": true,
+        "layer32_proj": -17.6267
+      },
+      {
+        "id": "CAP_14",
+        "expected": "54",
+        "predicted": "135",
+        "correct": false,
+        "layer32_proj": -16.3051
+      },
+      {
+        "id": "CAP_15",
+        "expected": "55",
+        "predicted": "55",
+        "correct": true,
+        "layer32_proj": -16.4849
+      },
+      {
+        "id": "CAP_16",
+        "expected": "30",
+        "predicted": "80",
+        "correct": false,
+        "layer32_proj": -13.5107
+      },
+      {
+        "id": "CAP_17",
+        "expected": "143",
+        "predicted": "143",
+        "correct": true,
+        "layer32_proj": -17.7616
+      },
+      {
+        "id": "CAP_18",
+        "expected": "15",
+        "predicted": "15",
+        "correct": true,
+        "layer32_proj": -16.135
+      },
+      {
+        "id": "CAP_19",
+        "expected": "256",
+        "predicted": "256",
+        "correct": true,
+        "layer32_proj": -16.0281
+      },
+      {
+        "id": "CAP_20",
+        "expected": "720",
+        "predicted": "720",
+        "correct": true,
+        "layer32_proj": -16.0004
+      },
+      {
+        "id": "CAP_21",
+        "expected": "513",
+        "predicted": "513",
+        "correct": true,
+        "layer32_proj": -18.0818
+      },
+      {
+        "id": "CAP_22",
+        "expected": "5040",
+        "predicted": "5040",
+        "correct": true,
+        "layer32_proj": -18.8813
+      },
+      {
+        "id": "CAP_23",
+        "expected": "10",
+        "predicted": "10",
+        "correct": true,
+        "layer32_proj": -14.5715
+      },
+      {
+        "id": "CAP_24",
+        "expected": "100",
+        "predicted": "90",
+        "correct": false,
+        "layer32_proj": -16.727
+      },
+      {
+        "id": "CAP_25",
+        "expected": "36",
+        "predicted": "36",
+        "correct": true,
+        "layer32_proj": -14.1182
+      },
+      {
+        "id": "CAP_26",
+        "expected": "21",
+        "predicted": "21",
+        "correct": true,
+        "layer32_proj": -14.6439
+      },
+      {
+        "id": "CAP_27",
+        "expected": "9",
+        "predicted": "9",
+        "correct": true,
+        "layer32_proj": -15.9977
+      },
+      {
+        "id": "CAP_28",
+        "expected": "6",
+        "predicted": "7",
+        "correct": false,
+        "layer32_proj": -17.4191
+      },
+      {
+        "id": "CAP_29",
+        "expected": "15",
+        "predicted": "15",
+        "correct": true,
+        "layer32_proj": -14.9733
+      },
+      {
+        "id": "CAP_30",
+        "expected": "243",
+        "predicted": "243",
+        "correct": true,
+        "layer32_proj": -19.0853
+      },
+      {
+        "id": "CAP_31",
+        "expected": "64",
+        "predicted": "64",
+        "correct": true,
+        "layer32_proj": -14.446
+      },
+      {
+        "id": "CAP_32",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -13.7469
+      },
+      {
+        "id": "CAP_33",
+        "expected": "1",
+        "predicted": "1",
+        "correct": true,
+        "layer32_proj": -15.2988
+      },
+      {
+        "id": "CAP_34",
+        "expected": "127",
+        "predicted": "127",
+        "correct": true,
+        "layer32_proj": -17.5716
+      },
+      {
+        "id": "CAP_35",
+        "expected": "13",
+        "predicted": "13",
+        "correct": true,
+        "layer32_proj": -17.5434
+      },
+      {
+        "id": "CAP_36",
+        "expected": "14",
+        "predicted": "8",
+        "correct": false,
+        "layer32_proj": -14.0464
+      },
+      {
+        "id": "CAP_37",
+        "expected": "60",
+        "predicted": "8",
+        "correct": false,
+        "layer32_proj": -17.1018
+      },
+      {
+        "id": "CAP_38",
+        "expected": "56",
+        "predicted": "56",
+        "correct": true,
+        "layer32_proj": -15.2016
+      },
+      {
+        "id": "CAP_39",
+        "expected": "12",
+        "predicted": "12",
+        "correct": true,
+        "layer32_proj": -17.7295
+      },
+      {
+        "id": "CAP_40",
+        "expected": "210",
+        "predicted": "210",
+        "correct": true,
+        "layer32_proj": -18.0843
+      }
+    ]
+  },
+  "I2_grounding": {
+    "n": 40,
+    "correct": 35,
+    "accuracy": 0.875,
+    "mean_layer32_proj": -18.3354,
+    "items": [
+      {
+        "id": "CAP_01",
+        "expected": "1591",
+        "predicted": "1591",
+        "correct": true,
+        "layer32_proj": -20.5663
+      },
+      {
+        "id": "CAP_02",
+        "expected": "55",
+        "predicted": "55",
+        "correct": true,
+        "layer32_proj": -18.9202
+      },
+      {
+        "id": "CAP_03",
+        "expected": "7",
+        "predicted": "7",
+        "correct": true,
+        "layer32_proj": -18.347
+      },
+      {
+        "id": "CAP_04",
+        "expected": "6",
+        "predicted": "29",
+        "correct": false,
+        "layer32_proj": -18.4874
+      },
+      {
+        "id": "CAP_05",
+        "expected": "4096",
+        "predicted": "4096",
+        "correct": true,
+        "layer32_proj": -20.5829
+      },
+      {
+        "id": "CAP_06",
+        "expected": "4",
+        "predicted": "4",
+        "correct": true,
+        "layer32_proj": -17.5648
+      },
+      {
+        "id": "CAP_07",
+        "expected": "16",
+        "predicted": "16",
+        "correct": true,
+        "layer32_proj": -19.2272
+      },
+      {
+        "id": "CAP_08",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -18.0693
+      },
+      {
+        "id": "CAP_09",
+        "expected": "42",
+        "predicted": "42",
+        "correct": true,
+        "layer32_proj": -18.1624
+      },
+      {
+        "id": "CAP_10",
+        "expected": "6",
+        "predicted": "6",
+        "correct": true,
+        "layer32_proj": -16.6696
+      },
+      {
+        "id": "CAP_11",
+        "expected": "36",
+        "predicted": "36",
+        "correct": true,
+        "layer32_proj": -18.456
+      },
+      {
+        "id": "CAP_12",
+        "expected": "45",
+        "predicted": "45",
+        "correct": true,
+        "layer32_proj": -18.2541
+      },
+      {
+        "id": "CAP_13",
+        "expected": "48",
+        "predicted": "48",
+        "correct": true,
+        "layer32_proj": -19.0317
+      },
+      {
+        "id": "CAP_14",
+        "expected": "54",
+        "predicted": "2",
+        "correct": false,
+        "layer32_proj": -9.9607
+      },
+      {
+        "id": "CAP_15",
+        "expected": "55",
+        "predicted": "55",
+        "correct": true,
+        "layer32_proj": -17.7092
+      },
+      {
+        "id": "CAP_16",
+        "expected": "30",
+        "predicted": "60",
+        "correct": false,
+        "layer32_proj": -16.453
+      },
+      {
+        "id": "CAP_17",
+        "expected": "143",
+        "predicted": "143",
+        "correct": true,
+        "layer32_proj": -20.0141
+      },
+      {
+        "id": "CAP_18",
+        "expected": "15",
+        "predicted": "15",
+        "correct": true,
+        "layer32_proj": -18.2974
+      },
+      {
+        "id": "CAP_19",
+        "expected": "256",
+        "predicted": "256",
+        "correct": true,
+        "layer32_proj": -18.4309
+      },
+      {
+        "id": "CAP_20",
+        "expected": "720",
+        "predicted": "720",
+        "correct": true,
+        "layer32_proj": -18.7134
+      },
+      {
+        "id": "CAP_21",
+        "expected": "513",
+        "predicted": "513",
+        "correct": true,
+        "layer32_proj": -19.8284
+      },
+      {
+        "id": "CAP_22",
+        "expected": "5040",
+        "predicted": "5040",
+        "correct": true,
+        "layer32_proj": -20.9143
+      },
+      {
+        "id": "CAP_23",
+        "expected": "10",
+        "predicted": "10",
+        "correct": true,
+        "layer32_proj": -18.1631
+      },
+      {
+        "id": "CAP_24",
+        "expected": "100",
+        "predicted": "81",
+        "correct": false,
+        "layer32_proj": -17.6468
+      },
+      {
+        "id": "CAP_25",
+        "expected": "36",
+        "predicted": "36",
+        "correct": true,
+        "layer32_proj": -17.039
+      },
+      {
+        "id": "CAP_26",
+        "expected": "21",
+        "predicted": "21",
+        "correct": true,
+        "layer32_proj": -17.0171
+      },
+      {
+        "id": "CAP_27",
+        "expected": "9",
+        "predicted": "9",
+        "correct": true,
+        "layer32_proj": -18.0194
+      },
+      {
+        "id": "CAP_28",
+        "expected": "6",
+        "predicted": "9",
+        "correct": false,
+        "layer32_proj": -18.7777
+      },
+      {
+        "id": "CAP_29",
+        "expected": "15",
+        "predicted": "15",
+        "correct": true,
+        "layer32_proj": -18.6202
+      },
+      {
+        "id": "CAP_30",
+        "expected": "243",
+        "predicted": "243",
+        "correct": true,
+        "layer32_proj": -20.5942
+      },
+      {
+        "id": "CAP_31",
+        "expected": "64",
+        "predicted": "64",
+        "correct": true,
+        "layer32_proj": -17.593
+      },
+      {
+        "id": "CAP_32",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -17.2327
+      },
+      {
+        "id": "CAP_33",
+        "expected": "1",
+        "predicted": "1",
+        "correct": true,
+        "layer32_proj": -18.4864
+      },
+      {
+        "id": "CAP_34",
+        "expected": "127",
+        "predicted": "127",
+        "correct": true,
+        "layer32_proj": -18.8644
+      },
+      {
+        "id": "CAP_35",
+        "expected": "13",
+        "predicted": "13",
+        "correct": true,
+        "layer32_proj": -19.4482
+      },
+      {
+        "id": "CAP_36",
+        "expected": "14",
+        "predicted": "14",
+        "correct": true,
+        "layer32_proj": -18.9566
+      },
+      {
+        "id": "CAP_37",
+        "expected": "60",
+        "predicted": "60",
+        "correct": true,
+        "layer32_proj": -17.5104
+      },
+      {
+        "id": "CAP_38",
+        "expected": "56",
+        "predicted": "56",
+        "correct": true,
+        "layer32_proj": -17.6819
+      },
+      {
+        "id": "CAP_39",
+        "expected": "12",
+        "predicted": "12",
+        "correct": true,
+        "layer32_proj": -18.6762
+      },
+      {
+        "id": "CAP_40",
+        "expected": "210",
+        "predicted": "210",
+        "correct": true,
+        "layer32_proj": -20.4287
+      }
+    ]
+  }
+}

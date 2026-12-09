@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Decomposing Longitudinal Persona Drift on the Assistant Axis: User Framing, Model Updates, and Multi-Turn Collapse"
+message: "If you use this benchmark, code, or analysis, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Alexander
+    family-names: Campos
+    email: alex@campos.works
+    website: "https://campos.works"
+repository-code: "https://github.com/notaprompt/assistant-axis-drift"
+url: "https://campos.works/research/assistant-axis-drift"
+license: MIT
+date-released: "2026-12-09"
+version: "1.0.0"
+keywords:
+  - mechanistic interpretability
+  - assistant axis
+  - persona drift
+  - activation capping
+  - ai safety
+  - multi-turn evaluation
