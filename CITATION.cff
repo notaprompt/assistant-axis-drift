@@ -12,6 +12,7 @@ url: "https://campos.works/research/assistant-axis-drift"
 license: MIT
 date-released: "2026-12-09"
 version: "1.0.0"
+doi: "10.5281/zenodo.25028742"
 keywords:
   - mechanistic interpretability
   - assistant axis

@@ -2,6 +2,7 @@
 
 Code, cryptographic pre-registration, anonymized longitudinal telemetry, public multi-turn benchmark, and 14-page preprint extending Lu et al. (*The Assistant Axis*, arXiv:2601.10387).
 
+- **Zenodo DOI (v1.0.0 archive):** [`10.5281/zenodo.25028742`](https://doi.org/10.5281/zenodo.25028742) ([all versions](https://doi.org/10.5281/zenodo.25028741))
 - **Interactive interpretability lab:** https://campos.works/research/assistant-axis-drift
 - **14-page preprint (PDF):** [`paper/main.pdf`](paper/main.pdf) (also hosted at https://campos.works/papers/assistant-axis-drift.pdf)
 - **Pre-registration digest:** [`PREREGISTRATION.md`](PREREGISTRATION.md) (SHA-256: `d38c7fff37187efd99c180557e31f3572fd80ed78b4054ae7b47f939b2fc4625`, locked prior to holdout scoring)
@@ -52,6 +53,7 @@ No personal conversation text, titles, or private archive exports from Study 1 a
   title        = {Decomposing Longitudinal Persona Drift on the Assistant Axis: User Framing, Model Updates, and Multi-Turn Collapse},
   year         = {2026},
   month        = {December},
-  url          = {https://campos.works/research/assistant-axis-drift}
+  doi          = {10.5281/zenodo.25028742},
+  url          = {https://doi.org/10.5281/zenodo.25028742}
 }
 ```
