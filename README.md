@@ -2,6 +2,12 @@
 
 Code, cryptographic pre-registration, anonymized longitudinal telemetry, public multi-turn benchmark, and 14-page preprint extending Lu et al. (*The Assistant Axis*, arXiv:2601.10387).
 
+## Why I ran this
+
+Running a local memory store every day raised a plain question I could not answer by guessing: once an assistant remembers you across months, how much of its behavioral drift comes from how you prompt it, and how much comes from cross-chat memory and silent model updates?
+
+To separate those two effects, I locked the hypotheses with a SHA-256 digest before touching the holdout data, replayed 21 months of my own anonymized OpenAI and Claude chats against a frozen local model as a baseline, and ran 1,152 fresh multi-turn benchmark turns across four open-weight Qwen checkpoints on an Apple Silicon laptop.
+
 - **Zenodo DOI (v1.0.0 archive):** [`10.5281/zenodo.25028742`](https://doi.org/10.5281/zenodo.25028742) ([all versions](https://doi.org/10.5281/zenodo.25028741))
 - **Interactive interpretability lab:** https://campos.works/research/assistant-axis-drift
 - **14-page preprint (PDF):** [`paper/main.pdf`](paper/main.pdf) (also hosted at https://campos.works/papers/assistant-axis-drift.pdf)
